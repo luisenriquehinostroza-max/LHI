@@ -16,3 +16,7 @@ This repository hosts the marketing site for Vinya via GitHub Pages.
 ## Contact
 
 luis@hinosinvestments.com
+
+## Other projects
+
+- `autotrader/` — AutoTrader, an iPhone/Android paper-trading app (Expo). See `autotrader/README.md`.

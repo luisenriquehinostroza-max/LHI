@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "AutoTrader",
+    "slug": "autotrader",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.hinosinvestments.autotrader" },
+    "android": { "package": "com.hinosinvestments.autotrader" }
+  }
+}
